@@ -1,7 +1,23 @@
 {
- "updatedAt": "2026-11-29T15:04:24.084Z",
+ "updatedAt": "2026-11-29T16:05:52.031Z",
  "source": "cloudflare",
  "albums": [
+  {
+   "id": "424a7bc0f6df81f1b725e1b333a108a5",
+   "album": "Norman Fucking Rockwell!",
+   "artist": "Lana Del Rey",
+   "genres": [
+    "Alternative"
+   ],
+   "lang": null,
+   "rating": null,
+   "listened": true,
+   "listenedOn": "2026-11-29",
+   "released": "2019-08-30",
+   "link": "https://open.spotify.com/album/5XpEKORZ4y6OrCZSKsi46A",
+   "cover": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+   "coverAlt": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c6/5f/b9/c65fb9eb-da2f-89a9-b640-2fff1fc3a660/19UMGIM61350.rgb.jpg/600x600bb.jpg"
+  },
   {
    "id": "424a7bc0f6df813b9153e63d31b08cc3",
    "album": "Honeymoon",
