@@ -1,7 +1,23 @@
 {
- "updatedAt": "2026-11-29T16:05:52.031Z",
+ "updatedAt": "2026-11-29T17:09:04.921Z",
  "source": "cloudflare",
  "albums": [
+  {
+   "id": "424a7bc0f6df816398e7ffa027a65ab7",
+   "album": "Chemtrails Over The Country Club",
+   "artist": "Lana Del Rey",
+   "genres": [
+    "Pop"
+   ],
+   "lang": null,
+   "rating": null,
+   "listened": true,
+   "listenedOn": "2026-11-29",
+   "released": "2021-03-19",
+   "link": "https://open.spotify.com/album/6QeosPQpJckkW0Obir5RT8",
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ca929c6e766cb8591a286e0d",
+   "coverAlt": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/79/c5/7479c518-a8ba-2054-b978-c87293194260/20UM1IM09851.rgb.jpg/600x600bb.jpg"
+  },
   {
    "id": "424a7bc0f6df81f1b725e1b333a108a5",
    "album": "Norman Fucking Rockwell!",
