@@ -1,7 +1,23 @@
 {
- "updatedAt": "2026-12-02T09:53:09.418Z",
+ "updatedAt": "2026-12-02T12:31:21.505Z",
  "source": "cloudflare",
  "albums": [
+  {
+   "id": "429a7bc0f6df8197906fe2c51366987c",
+   "album": "Lifetime",
+   "artist": "Erika de Casier",
+   "genres": [
+    "Électronique"
+   ],
+   "lang": null,
+   "rating": null,
+   "listened": true,
+   "listenedOn": "2026-12-02",
+   "released": "2025-05-08",
+   "link": "https://open.spotify.com/album/5FheaW3Id8fdXnezRcgQ6Z",
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735f8d0856c8b7c5357dbb3bba",
+   "coverAlt": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/42/69/2a4269c9-0473-2ef8-984a-45dcea7671d3/199350446337.jpg/600x600bb.jpg"
+  },
   {
    "id": "424a7bc0f6df816398e7ffa027a65ab7",
    "album": "Chemtrails Over The Country Club",
